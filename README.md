@@ -13,9 +13,6 @@
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=19&amp;duration=3000&amp;pause=1200&amp;color=FF657D&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Welcome+to+my+digital+universe;Bienvenido+a+mi+universo+digital;Turning+curiosity+into+code;De+la+curiosidad+al+c%C3%B3digo;Exploring+the+world+of+development;Always+learning.+Always+building." alt="De la curiosidad al código / Turning curiosity into code">
   <p>
-    <a href="https://github.com/ILV8411?tab=overview">
-      <img src="https://img.shields.io/badge/Seguirme%20%2F%20Follow-B52F50?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Seguirme en GitHub / Follow me on GitHub">
-    </a>
     <a href="https://github.com/ILV8411?tab=followers">
       <img src="https://img.shields.io/github/followers/ILV8411?style=for-the-badge&amp;logo=github&amp;label=Followers&amp;color=B52F50&amp;labelColor=181420" alt="Seguidores en GitHub / GitHub followers">
     </a>
