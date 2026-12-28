@@ -19,7 +19,7 @@
     <a href="https://discord.com/users/1071858457747148890">
       <img src="https://img.shields.io/badge/Discord-Contact-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white&amp;labelColor=181420" alt="Contacto en Discord / Discord contact">
     </a>
-    <img src="https://komarev.com/ghpvc/?username=ILV8411&amp;style=for-the-badge&amp;color=B52F50&amp;label=PROFILE+VIEWS" alt="Visitas del perfil / Profile views">
+    <img src="https://komarev.com/ghpvc/?username=ILV8411&amp;style=for-the-badge&amp;color=990000&amp;label=PROFILE+VIEWS" alt="Visitas del perfil / Profile views">
   </p>
   <img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:302052,45:B52F50,74:FF657D,100:FF9D8B&amp;height=3" width="100%" alt="">
 </div>
@@ -124,9 +124,9 @@ Me interesan especialmente la automatización, Discord y los videojuegos.
 
 <div align="center">
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ILV8411&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=FF657D&amp;icon_color=94E1F2&amp;text_color=C9D1D9&amp;ring_color=E85670" alt="Estadísticas de GitHub / GitHub statistics" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ILV8411&amp;theme=github_dark&amp;bg_color=0D1117&amp;title_color=FF657D&amp;icon_color=94E1F2&amp;animation=load" alt="Estadísticas de GitHub / GitHub statistics" />
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ILV8411&amp;layout=compact&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=C8A9FF&amp;text_color=C9D1D9" alt="Lenguajes más usados / Most used languages" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ILV8411&amp;theme=github_dark&amp;bg_color=0D1117&amp;title_color=C8A9FF&amp;animation=draw" alt="Lenguajes por repositorio / Languages by repository" />
 
   <br /><br />
 
