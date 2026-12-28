@@ -163,7 +163,7 @@ Me interesan especialmente la automatización, Discord y los videojuegos.
 <div align="center">
 
   <a href="https://discord.com/users/1071858457747148890">
-    <img src="https://statusbanner.com/banner/cyber-neon/1071858457747148890.svg?animatedAvatar=1&amp;radius=40&amp;showUsername=1" width="85%" alt="ILV_8411 Discord Profile" />
+    <img src="https://statusbanner.com/banner/aurora-glass/1071858457747148890.svg?hideTag=1&animatedAvatar=1&radius=40&profileBackground=1" />
   </a>
 
   <br /><br />
