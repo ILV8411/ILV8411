@@ -34,10 +34,10 @@ Las cuatro cifras de `ILV_8411` son instrucciones. Si las sigues con un lápiz, 
 
 <p align="center">
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/sello-movil.svg#still">
-  <source media="(max-width: 600px)" srcset="./assets/sello-movil.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sello.svg#still">
-  <img src="./assets/sello.svg" width="100%" alt="Sello 8411. Ocho pétalos entrelazados, cuatro órbitas concéntricas, un solo trazo y una vuelta completa.">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/sello-8411-movil.svg#still">
+  <source media="(max-width: 600px)" srcset="./assets/sello-8411-movil.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sello-8411.svg#still">
+  <img src="./assets/sello-8411.svg" width="100%" alt="Sello 8411. Ocho pétalos entrelazados, cuatro órbitas concéntricas, un solo trazo y una vuelta completa.">
 </picture>
 </p>
 
@@ -82,7 +82,7 @@ Cambia `petalos` a `5` o a `13`. El lápiz sigue dando una vuelta completa. Lo q
 <details>
 <summary><strong>HTML + CSS</strong> · Detener el tiempo</summary>
 
-El dibujo es un [SVG](https://github.com/ILV8411/ILV8411/blob/main/assets/sello.svg). Las estrellas tardan 56 segundos en dar una vuelta. Si prefieres menos movimiento, se queda quieta.
+El dibujo es un [SVG](https://github.com/ILV8411/ILV8411/blob/main/assets/sello-8411.svg). Las estrellas tardan 56 segundos en dar una vuelta. Si prefieres menos movimiento, se queda quieta.
 
 ```css
 @keyframes roll {
