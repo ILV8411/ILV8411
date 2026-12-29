@@ -1,225 +1,121 @@
 <p align="center">
-  <img src="./assets/eclipse-banner-hechizo.gif" width="100%" alt="Eclipse rojo animado con una hechicera y un perro / Animated red eclipse with a sorceress and a dog">
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/portada-movil.jpg">
+  <img src="./assets/portada.jpg" width="100%" alt="ILV_8411 · Grimorio escarlata. La corona de la Bruja Escarlata ante un eclipse rojo.">
+</picture>
 </p>
 
-<p align="center">
-  <sub><a href="https://raw.githubusercontent.com/ILV8411/ILV8411/main/assets/eclipse-banner-hechizo.gif">Ver banner en bucle / Watch the looping banner</a></sub>
-</p>
+<img width="390" src="./assets/caos.svg" alt="Magia del caos">
 
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/crimson-title.svg#still">
-    <img src="./assets/crimson-title.svg" width="100%" alt="Crimson Eclipse · ILV_8411 · Aprendiz de desarrollo / Aspiring developer">
-  </picture>
-</p>
+**Wanda reescribe la realidad. Yo, el README.**
 
-<a name="menu"></a>
+Soy **ILV_8411** y estoy aprendiendo **Python, HTML y CSS**. Me gusta cambiar un número, recargar la página y descubrir que acabo de mandar el menú a otra dimensión.
 
-<p align="center">
-  <a href="#sobre-mi"><img src="https://img.shields.io/badge/Sobre%20m%C3%AD-B23B59?style=for-the-badge" alt="Sobre mí"></a> ·
-  <a href="#repositorios"><img src="https://img.shields.io/badge/Repositorios-6941A5?style=for-the-badge" alt="Repositorios"></a> ·
-  <a href="#tecnologias"><img src="https://img.shields.io/badge/Tecnolog%C3%ADas-285E98?style=for-the-badge" alt="Tecnologías"></a> ·
-  <a href="#laboratorio"><img src="https://img.shields.io/badge/Laboratorio-84551F?style=for-the-badge" alt="Laboratorio"></a> ·
-  <a href="#actividad"><img src="https://img.shields.io/badge/Actividad-246B68?style=for-the-badge" alt="Actividad"></a> ·
-  <a href="#comentarios"><img src="https://img.shields.io/badge/Comentarios-864176?style=for-the-badge" alt="Comentarios"></a> ·
-  <a href="#contacto"><img src="https://img.shields.io/badge/Cont%C3%A1ctame-9C3F53?style=for-the-badge" alt="Contáctame"></a>
-</p>
+Quiero aprender a automatizar tareas, darles personalidad a los bots de Discord y descubrir por qué el menú de algunos videojuegos ya te mete en su mundo antes de pulsar *Jugar*.
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=19&amp;duration=3000&amp;pause=1200&amp;color=FF657D&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Welcome+to+my+digital+universe;Bienvenido+a+mi+universo+digital;Turning+curiosity+into+code;De+la+curiosidad+al+c%C3%B3digo;Exploring+the+world+of+development;Always+learning.+Always+building." alt="De la curiosidad al código / Turning curiosity into code">
-</p>
+<details>
+<summary>English · About me</summary>
 
-<p align="center">
-  <a href="https://discord.com/users/1071858457747148890"><img src="https://img.shields.io/badge/Discord-Contact-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white&amp;labelColor=181420" alt="Contacto en Discord / Discord contact"></a>
-  <a href="https://github.com/ILV8411?tab=followers"><img src="https://img.shields.io/github/followers/ILV8411?style=for-the-badge&amp;logo=github&amp;label=Followers&amp;color=B52F50&amp;labelColor=181420" alt="Seguidores en GitHub / GitHub followers"></a>
-  <img src="https://komarev.com/ghpvc/?username=ILV8411&amp;style=for-the-badge&amp;color=990000&amp;label=PROFILE+VIEWS" alt="Visitas del perfil / Profile views">
-</p>
+**Wanda rewrites reality. I rewrite the README.**
 
-<a name="sobre-mi"></a>
+I’m **ILV_8411**, learning Python, HTML and CSS. I love changing one number, refreshing the page and discovering I’ve sent the menu to another dimension.
 
-## Sobre mí / About me
+I want to automate repetitive tasks, give Discord bots a little personality and figure out how some games pull you into their world before you even hit *Play*.
 
-**ES** · ¡Hola! Soy **ILV_8411**, un aprendiz de programación explorando el mundo del desarrollo. Actualmente estoy aprendiendo Python y desarrollo web, experimentando con nuevas tecnologías y convirtiendo ideas en proyectos. Me interesan especialmente la automatización, Discord y los videojuegos.
+The diagram below turns my handle into a sigil. Eight petals, four orbits, one continuous stroke, one full turn. Open the Python section to draw it yourself.
 
-**EN** · Hey! I'm **ILV_8411**, an aspiring developer exploring the world of programming. I'm currently learning Python and web development, experimenting with new technologies and discovering how to turn ideas into real projects. I'm particularly interested in automation, Discord, and gaming-related development.
-
-<p>
-  <img src="https://img.shields.io/badge/Current_Status-Learning-E85670?style=flat-square&amp;labelColor=181420" alt="En aprendizaje / Learning">
-  <img src="https://img.shields.io/badge/Focus-Development-A67BE4?style=flat-square&amp;labelColor=181420" alt="Desarrollo / Development">
-  <img src="https://img.shields.io/badge/Mindset-Never_Stop_Learning-73CADA?style=flat-square&amp;labelColor=181420" alt="Seguir aprendiendo / Never stop learning">
-</p>
-
-<a name="repositorios"></a>
-
-## Repositorios públicos / Public repositories
-
-> **[ILV8411 / ILV8411](https://github.com/ILV8411/ILV8411)**
->
-> README de perfil bilingüe con banner animado e información sobre mis intereses.  
-> Bilingual profile README with an animated banner and an overview of my interests.
->
-> [Ver repositorio / View repository](https://github.com/ILV8411/ILV8411) · [Historial / History](https://github.com/ILV8411/ILV8411/commits/main/)
-
-<a name="tecnologias"></a>
-
-## Tecnologías y herramientas / Technologies & tools
-
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/learning.svg#still">
-    <img src="./assets/learning.svg" width="100%" alt="Python · HTML · CSS">
-  </picture>
-</p>
-
-**Entorno / Environment** · Visual Studio Code · Git · GitHub
-
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,git,github&amp;theme=dark" width="130" alt="Visual Studio Code, Git y GitHub / Visual Studio Code, Git and GitHub">
-</p>
-
-## Mis intereses / My interests
-
-| Área / Area | Qué me interesa / What interests me |
-| --- | --- |
-| **Automatización / Automation** | Simplificar tareas / Making things easier |
-| **Discord** | Comunidades y bots / Communities and bots |
-| **Desarrollo web / Web development** | Crear experiencias / Creating experiences |
-| **Videojuegos / Gaming** | Explorar mundos virtuales / Exploring virtual worlds |
+</details>
 
 <a name="laboratorio"></a>
 
-## Laboratorio / Learning lab
+<img width="390" src="./assets/firma.svg" alt="El sello de mi alias">
+
+Las cuatro cifras de `ILV_8411` son instrucciones. Si las sigues con un lápiz, obtienes mi firma.
+
+<p align="center">
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/sello-movil.svg">
+  <img src="./assets/sello.svg" width="100%" alt="Sello 8411. Ocho pétalos entrelazados, cuatro órbitas concéntricas, un solo trazo y una vuelta completa.">
+</picture>
+</p>
 
 <details>
-<summary><strong>Python</strong> · Filtrar archivos / Filter files</summary>
+<summary><strong>Python</strong> · Dibujar el sello</summary>
 
-Selecciona los archivos que terminan en `.gif`. / Keep only files ending in `.gif`.
+Guarda [sello.py](https://github.com/ILV8411/ILV8411/blob/main/sello.py) y ejecútalo con `python sello.py` en un equipo con Python y Tk. Primero aparecen las cuatro guías. Después, el lápiz dibuja los ocho círculos sin levantarse del papel.
 
 ```python
-archivos = ["banner.gif", "README.md", "icono.svg"]
-animados = [a for a in archivos if a.endswith(".gif")]
-print(animados)
+import turtle as t
+
+t.bgcolor("#f5dfc2")
+t.hideturtle()
+t.speed(0)
+t.color("#281210")
+
+for r in (55, 98, 148, 177):
+    t.penup()
+    t.goto(0, -r)
+    t.pendown()
+    t.circle(r)
+
+t.penup()
+t.home()
+t.pendown()
+t.color("#b1191b")
+t.width(3)
+t.speed(6)
+
+petalos = 8
+for _ in range(petalos):
+    t.circle(68)
+    t.left(360 / petalos)
+
+t.done()
 ```
 
-**Resultado / Output** · `['banner.gif']`
+Cambia `petalos` a `5` o a `13`. El lápiz sigue dando una vuelta completa. Lo que cambia es cuánto gira después de cada círculo.
 
 </details>
 
 <details>
-<summary><strong>HTML</strong> · Abrir una nota / Open a note</summary>
+<summary><strong>HTML + CSS</strong> · Detener el tiempo</summary>
 
-Un desplegable con HTML. / A disclosure built with HTML.
-
-```html
-<details>
-  <summary>Ver nota</summary>
-  <p>El banner se repite en bucle.</p>
-</details>
-```
-
-<details>
-<summary>Probar el ejemplo / Try it</summary>
-
-El banner se repite en bucle. / The banner loops.
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>CSS</strong> · Crear un degradado / Make a gradient</summary>
-
-Cuatro colores del tema en una sola línea. / Four colors from the theme in one line.
+El dibujo es un [SVG](https://github.com/ILV8411/ILV8411/blob/main/assets/sello.svg). Las estrellas tardan 56 segundos en dar una vuelta. Si prefieres menos movimiento, se queda quieta.
 
 ```css
-.acento {
-  height: 4px;
-  background: linear-gradient(90deg, #ff7598, #ffbc80, #c393ff, #7ee8e8);
+@keyframes roll {
+  to { transform: rotate(360deg) }
+}
+
+.orbit {
+  animation: roll 56s
+    linear infinite;
+}
+
+@media (prefers-reduced-motion) {
+  .orbit { animation: none }
 }
 ```
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/crimson-accent.svg#still">
-  <img src="./assets/crimson-accent.svg" width="100%" alt="Degradado de coral, ámbar, violeta y cian / Coral, amber, violet, and cyan gradient">
-</picture>
+En el [código del perfil](https://github.com/ILV8411/ILV8411/blob/main/README.md), la etiqueta `<picture>` elige otra composición para pantallas pequeñas. Mismo hechizo, menos espacio.
 
 </details>
 
 <details>
-<summary>Recursos de aprendizaje / Learning resources</summary>
+<summary><strong>Archivo secreto</strong> · El guardián</summary>
 
-- [Tutorial oficial de Python](https://docs.python.org/es/3/tutorial/)
-- [Estructura HTML en MDN](https://developer.mozilla.org/es/docs/Learn_web_development/Core/Structuring_content)
-- [Fundamentos de CSS en MDN](https://developer.mozilla.org/es/docs/Learn_web_development/Core/Styling_basics)
-- [Libro Pro Git en español](https://git-scm.com/book/es/v2)
+En mi portada anterior, Wanda podía alterar la realidad. Al perro le bastaba con mirar a cámara para robarle la escena.
 
-</details>
-
-<a name="actividad"></a>
-
-## Actividad / Activity
-
-[Ver calendario de contribuciones en GitHub / View my GitHub contribution calendar](https://github.com/ILV8411?tab=overview#js-contribution-activity-description)
-
-<details>
-<summary>Estadísticas de GitHub / GitHub dashboard</summary>
-
-<p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ILV8411&amp;theme=github_dark&amp;bg_color=0D1117&amp;title_color=FF657D&amp;icon_color=94E1F2&amp;animation=load" alt="Estadísticas de GitHub / GitHub stats">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ILV8411&amp;theme=github_dark&amp;bg_color=0D1117&amp;title_color=C8A9FF&amp;animation=draw" alt="Lenguajes por repositorio / Languages by repository">
-</p>
-<p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=ILV8411&amp;hide_border=true&amp;background=0D1117&amp;ring=FF657D&amp;fire=FF9D8B&amp;currStreakLabel=FF657D&amp;sideLabels=C9D1D9&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;dates=8B949E" alt="Racha de GitHub / GitHub streak">
-</p>
+[Ver la portada animada](https://raw.githubusercontent.com/ILV8411/ILV8411/main/assets/eclipse-banner-hechizo.gif) · [Historial del perfil](https://github.com/ILV8411/ILV8411/commits/main/)
 
 </details>
 
-<details>
-<summary>Gráfico de contribuciones / Contribution graph</summary>
+<img src="./assets/hilo.png" width="100%" alt="Dos manos entrelazan un hilo escarlata alrededor de una estrella.">
+
+<p align="center"><strong>¿Qué tarea te gustaría automatizar?</strong><br>
+Te leo por aquí.</p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ILV8411&amp;bg_color=0D1117&amp;color=FF657D&amp;line=E85670&amp;point=FFD2AC&amp;area=true&amp;area_color=B52F50&amp;hide_border=true&amp;custom_title=Development%20Activity" alt="Gráfico de contribuciones / Contribution activity graph">
+  <a href="https://github.com/ILV8411/ILV8411/issues/1"><img src="./assets/visitas.svg" width="158" alt="Libro de visitas"></a> &nbsp;
+  <a href="https://discord.com/users/1071858457747148890"><img src="./assets/discord.svg" width="98" alt="Discord"></a>
 </p>
-
-</details>
-
-<a name="comentarios"></a>
-
-## Comentarios / Guestbook
-
-Deja un saludo, una pregunta o una sugerencia en mi libro de visitas. / Leave a hello, a question, or a suggestion in my guestbook.
-
-[**Dejar un comentario / Leave a comment ↗**](https://github.com/ILV8411/ILV8411/issues/1)
-
-<a name="contacto"></a>
-
-## Contacto / Contact
-
-<p align="center">
-  <a href="https://discord.com/users/1071858457747148890">
-    <img src="https://statusbanner.com/banner/aurora-glass/1071858457747148890.svg?hideTag=1&amp;animatedAvatar=1&amp;radius=40&amp;profileBackground=1" width="520" alt="Actividad en Discord / Discord activity">
-  </a>
-</p>
-
-[Encuéntrame en Discord / Find me on Discord](https://discord.com/users/1071858457747148890) · [GitHub](https://github.com/ILV8411)
-
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/crimson-accent.svg#still">
-    <img width="100%" src="./assets/crimson-accent.svg" alt="">
-  </picture>
-</p>
-
-<p align="center">
-  <strong>Toda persona experta empezó como principiante.</strong><br>
-  Every expert was once a beginner.<br>
-  <sub>Mantén la curiosidad. Sigue aprendiendo. Crea algo que te importe.</sub><br>
-  <sub>Stay curious. Keep learning. Build something meaningful.</sub>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/BUILT_WITH-PASSION-FF3333?style=flat-square&amp;labelColor=181420&amp;logo=github" alt="Hecho con pasión / Built with passion">
-  <img src="https://img.shields.io/badge/THEME-CRIMSON_ECLIPSE-990000?style=flat-square&amp;labelColor=181420" alt="Crimson Eclipse">
-</p>
-
-[↑ Volver al menú / Back to the menu](#menu)
