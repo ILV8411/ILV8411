@@ -1,13 +1,12 @@
 <p align="center">
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/portada-movil.jpg">
-  <img src="./assets/portada.jpg" width="100%" alt="ILV_8411 · Grimorio escarlata. La corona de la Bruja Escarlata ante un eclipse rojo.">
-</picture>
+  <img src="./assets/eclipse-banner-hechizo.gif" width="100%" alt="Eclipse rojo animado con una hechicera y un perro / Animated red eclipse with a sorceress and a dog">
+  <br>
+  <sub><a href="https://raw.githubusercontent.com/ILV8411/ILV8411/main/assets/eclipse-banner-hechizo.gif">Ver banner en bucle / Watch the looping banner</a></sub>
 </p>
 
 <a name="sobre-mi"></a>
 
-<img width="390" src="./assets/caos.svg" alt="Sobre mí / About me">
+<h3><img src="./assets/titulos/sobre-mi.svg" width="216" alt="Sobre mí / About me"></h3>
 
 **Bienvenido a mi universo digital.**
 
@@ -17,15 +16,9 @@
 
 **EN** · Hey! I'm **ILV_8411**, an aspiring developer exploring the world of programming. I'm currently learning Python and web development, experimenting with new technologies and discovering how to turn ideas into real projects. I'm particularly interested in automation, Discord, and gaming-related development.
 
-<p align="center">
-  <a href="https://discord.com/users/1071858457747148890">
-    <img src="https://statusbanner.com/banner/aurora-glass/1071858457747148890.svg?hideTag=1&amp;animatedAvatar=1&amp;radius=40&amp;profileBackground=1" width="520" alt="Actividad en Discord / Discord activity">
-  </a>
-</p>
-
 <a name="repositorios"></a>
 
-### Repositorios públicos / Public repositories
+<h3><img src="./assets/titulos/repositorios.svg" width="386" alt="Repositorios públicos / Public repositories"></h3>
 
 > **[ILV8411 / ILV8411](https://github.com/ILV8411/ILV8411)**
 >
@@ -35,15 +28,9 @@
 >
 > [Ver repositorio / View repository](https://github.com/ILV8411/ILV8411) · [Historial / History](https://github.com/ILV8411/ILV8411/commits/main/)
 
-<p align="center">
-  <img src="./assets/eclipse-banner-hechizo.gif" width="100%" alt="Eclipse rojo animado con una hechicera y un perro / Animated red eclipse with a sorceress and a dog">
-  <br>
-  <sub><a href="https://raw.githubusercontent.com/ILV8411/ILV8411/main/assets/eclipse-banner-hechizo.gif">Ver banner en bucle / Watch the looping banner</a></sub>
-</p>
-
 <a name="tecnologias"></a>
 
-### Tecnologías y herramientas / Technologies & tools
+<h3><img src="./assets/titulos/tecnologias.svg" width="478" alt="Tecnologías y herramientas / Technologies &amp; tools"></h3>
 
 **De la curiosidad al código / Turning curiosity into code**
 
@@ -53,7 +40,7 @@
 
 En aprendizaje / Learning · Desarrollo / Development · Seguir aprendiendo / Never stop learning
 
-### Mis intereses / My interests
+<h3><img src="./assets/titulos/intereses.svg" width="273" alt="Mis intereses / My interests"></h3>
 
 | Área / Area | Qué me interesa / What interests me |
 | --- | --- |
@@ -64,18 +51,9 @@ En aprendizaje / Learning · Desarrollo / Development · Seguir aprendiendo / Ne
 
 <a name="laboratorio"></a>
 
-<img width="390" src="./assets/firma.svg" alt="Laboratorio / Learning lab">
+<h3><img src="./assets/titulos/laboratorio.svg" width="258" alt="Laboratorio / Learning lab"></h3>
 
-<p align="center">
-<picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/sello-8411-movil.svg#still">
-  <source media="(max-width: 600px)" srcset="./assets/sello-8411-movil.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sello-8411.svg#still">
-  <img src="./assets/sello-8411.svg" width="100%" alt="Sello 8411. Ocho pétalos entrelazados, cuatro órbitas concéntricas, un solo trazo y una vuelta completa.">
-</picture>
-</p>
-
-### Python · Filtrar archivos / Filter files
+<h4><img src="./assets/titulos/python.svg" width="342" alt="Python · Filtrar archivos / Filter files"></h4>
 
 Selecciona los archivos que terminan en `.gif`. / Keep only files ending in `.gif`.
 
@@ -87,7 +65,7 @@ print(animados)
 
 **Resultado / Output** · `['banner.gif']`
 
-### HTML · Mostrar una nota / Display a note
+<h4><img src="./assets/titulos/html.svg" width="357" alt="HTML · Mostrar una nota / Display a note"></h4>
 
 ```html
 <p><strong>Nota</strong> · El banner se repite en bucle.</p>
@@ -95,7 +73,7 @@ print(animados)
 
 **Nota** · El banner se repite en bucle. / The banner loops.
 
-### CSS · Crear un degradado / Make a gradient
+<h4><img src="./assets/titulos/css.svg" width="362" alt="CSS · Crear un degradado / Make a gradient"></h4>
 
 Cuatro colores del tema en una sola línea. / Four colors from the theme in one line.
 
@@ -111,7 +89,7 @@ Cuatro colores del tema en una sola línea. / Four colors from the theme in one 
   <img src="./assets/crimson-accent.svg" width="100%" alt="Degradado de coral, ámbar, violeta y cian / Coral, amber, violet, and cyan gradient">
 </picture>
 
-### Recursos de aprendizaje / Learning resources
+<h4><img src="./assets/titulos/recursos.svg" width="343" alt="Recursos de aprendizaje / Learning resources"></h4>
 
 - [Tutorial oficial de Python](https://docs.python.org/es/3/tutorial/)
 - [Estructura HTML en MDN](https://developer.mozilla.org/es/docs/Learn_web_development/Core/Structuring_content)
@@ -120,11 +98,11 @@ Cuatro colores del tema en una sola línea. / Four colors from the theme in one 
 
 <a name="actividad"></a>
 
-### Actividad / Activity
+<h3><img src="./assets/titulos/actividad.svg" width="230" alt="Actividad / Activity"></h3>
 
 [Ver calendario de contribuciones en GitHub / View my GitHub contribution calendar](https://github.com/ILV8411?tab=overview#js-contribution-activity-description)
 
-### Estadísticas de GitHub / GitHub dashboard
+<h4><img src="./assets/titulos/estadisticas.svg" width="326" alt="Estadísticas de GitHub / GitHub dashboard"></h4>
 
 <p align="center">
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ILV8411&amp;theme=github_dark&amp;bg_color=0D1117&amp;title_color=FF657D&amp;icon_color=94E1F2&amp;animation=load" alt="Estadísticas de GitHub / GitHub stats">
@@ -134,7 +112,7 @@ Cuatro colores del tema en una sola línea. / Four colors from the theme in one 
   <img width="75%" src="https://streak-stats.demolab.com?user=ILV8411&amp;hide_border=true&amp;background=0D1117&amp;ring=FF657D&amp;fire=FF9D8B&amp;currStreakLabel=FF657D&amp;sideLabels=C9D1D9&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;dates=8B949E" alt="Racha de GitHub / GitHub streak">
 </p>
 
-### Gráfico de contribuciones / Contribution graph
+<h4><img src="./assets/titulos/contribuciones.svg" width="357" alt="Gráfico de contribuciones / Contribution graph"></h4>
 
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ILV8411&amp;bg_color=0D1117&amp;color=FF657D&amp;line=E85670&amp;point=FFD2AC&amp;area=true&amp;area_color=B52F50&amp;hide_border=true&amp;custom_title=Development%20Activity" alt="Gráfico de contribuciones / Contribution activity graph">
@@ -145,28 +123,31 @@ Cuatro colores del tema en una sola línea. / Four colors from the theme in one 
   <img src="https://komarev.com/ghpvc/?username=ILV8411&amp;style=for-the-badge&amp;color=990000&amp;label=PROFILE+VIEWS" alt="Visitas del perfil / Profile views">
 </p>
 
-<img src="./assets/hilo.png" width="100%" alt="Dos manos entrelazan un hilo escarlata alrededor de una estrella.">
-
 <a name="comentarios"></a>
 
 <p align="center">
 <strong>Deja un saludo, una pregunta o una sugerencia en mi libro de visitas.</strong><br>Leave a hello, a question, or a suggestion in my guestbook.
 </p>
 
-<a name="contacto"></a>
-
-### Contacto / Contact
-
 <p align="center">
-  <a href="https://github.com/ILV8411/ILV8411/issues/1"><img src="./assets/visitas.svg" width="158" alt="Libro de visitas"></a> &nbsp;
-  <a href="https://discord.com/users/1071858457747148890"><img src="./assets/discord.svg" width="98" alt="Discord"></a>
+  <a href="https://github.com/ILV8411/ILV8411/issues/1"><strong>Libro de visitas / Guestbook</strong></a>
 </p>
-
-[Encuéntrame en Discord / Find me on Discord](https://discord.com/users/1071858457747148890) · [GitHub](https://github.com/ILV8411)
 
 <p align="center">
   <strong>Toda persona experta empezó como principiante.</strong><br>
   Every expert was once a beginner.<br>
   <sub>Mantén la curiosidad. Sigue aprendiendo. Crea algo que te importe.</sub><br>
   <sub>Stay curious. Keep learning. Build something meaningful.</sub>
+</p>
+
+<a name="contacto"></a>
+
+<h3><img src="./assets/titulos/contacto.svg" width="218" alt="Contacto / Contact"></h3>
+
+[Encuéntrame en Discord / Find me on Discord](https://discord.com/users/1071858457747148890) · [GitHub](https://github.com/ILV8411)
+
+<p align="center">
+  <a href="https://discord.com/users/1071858457747148890">
+    <img src="https://statusbanner.com/banner/aurora-glass/1071858457747148890.svg?hideTag=1&amp;animatedAvatar=1&amp;radius=40&amp;profileBackground=1" width="520" alt="Actividad en Discord / Discord activity">
+  </a>
 </p>
