@@ -49,53 +49,6 @@ En aprendizaje / Learning · Desarrollo / Development · Seguir aprendiendo / Ne
 | **Desarrollo web / Web development** | Crear experiencias / Creating experiences |
 | **Videojuegos / Gaming** | Explorar mundos virtuales / Exploring virtual worlds |
 
-<a name="laboratorio"></a>
-
-<h3><img src="./assets/titulos/laboratorio.svg" width="258" alt="Laboratorio / Learning lab"></h3>
-
-<h4><img src="./assets/titulos/python.svg" width="342" alt="Python · Filtrar archivos / Filter files"></h4>
-
-Selecciona los archivos que terminan en `.gif`. / Keep only files ending in `.gif`.
-
-```python
-archivos = ["banner.gif", "README.md", "icono.svg"]
-animados = [a for a in archivos if a.endswith(".gif")]
-print(animados)
-```
-
-**Resultado / Output** · `['banner.gif']`
-
-<h4><img src="./assets/titulos/html.svg" width="357" alt="HTML · Mostrar una nota / Display a note"></h4>
-
-```html
-<p><strong>Nota</strong> · El banner se repite en bucle.</p>
-```
-
-**Nota** · El banner se repite en bucle. / The banner loops.
-
-<h4><img src="./assets/titulos/css.svg" width="362" alt="CSS · Crear un degradado / Make a gradient"></h4>
-
-Cuatro colores del tema en una sola línea. / Four colors from the theme in one line.
-
-```css
-.acento {
-  height: 4px;
-  background: linear-gradient(90deg, #ff7598, #ffbc80, #c393ff, #7ee8e8);
-}
-```
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/crimson-accent.svg#still">
-  <img src="./assets/crimson-accent.svg" width="100%" alt="Degradado de coral, ámbar, violeta y cian / Coral, amber, violet, and cyan gradient">
-</picture>
-
-<h4><img src="./assets/titulos/recursos.svg" width="343" alt="Recursos de aprendizaje / Learning resources"></h4>
-
-- [Tutorial oficial de Python](https://docs.python.org/es/3/tutorial/)
-- [Estructura HTML en MDN](https://developer.mozilla.org/es/docs/Learn_web_development/Core/Structuring_content)
-- [Fundamentos de CSS en MDN](https://developer.mozilla.org/es/docs/Learn_web_development/Core/Styling_basics)
-- [Libro Pro Git en español](https://git-scm.com/book/es/v2)
-
 <a name="actividad"></a>
 
 <h3><img src="./assets/titulos/actividad.svg" width="230" alt="Actividad / Activity"></h3>
@@ -123,6 +76,18 @@ Cuatro colores del tema en una sola línea. / Four colors from the theme in one 
   <img src="https://komarev.com/ghpvc/?username=ILV8411&amp;style=for-the-badge&amp;color=990000&amp;label=PROFILE+VIEWS" alt="Visitas del perfil / Profile views">
 </p>
 
+<a name="contacto"></a>
+
+<h3><img src="./assets/titulos/contacto.svg" width="218" alt="Contacto / Contact"></h3>
+
+[Encuéntrame en Discord / Find me on Discord](https://discord.com/users/1071858457747148890) · [GitHub](https://github.com/ILV8411)
+
+<p align="center">
+  <a href="https://discord.com/users/1071858457747148890">
+    <img src="https://statusbanner.com/banner/aurora-glass/1071858457747148890.svg?hideTag=1&amp;animatedAvatar=1&amp;radius=40&amp;profileBackground=1" width="520" alt="Actividad en Discord / Discord activity">
+  </a>
+</p>
+
 <a name="comentarios"></a>
 
 <p align="center">
@@ -138,16 +103,4 @@ Cuatro colores del tema en una sola línea. / Four colors from the theme in one 
   Every expert was once a beginner.<br>
   <sub>Mantén la curiosidad. Sigue aprendiendo. Crea algo que te importe.</sub><br>
   <sub>Stay curious. Keep learning. Build something meaningful.</sub>
-</p>
-
-<a name="contacto"></a>
-
-<h3><img src="./assets/titulos/contacto.svg" width="218" alt="Contacto / Contact"></h3>
-
-[Encuéntrame en Discord / Find me on Discord](https://discord.com/users/1071858457747148890) · [GitHub](https://github.com/ILV8411)
-
-<p align="center">
-  <a href="https://discord.com/users/1071858457747148890">
-    <img src="https://statusbanner.com/banner/aurora-glass/1071858457747148890.svg?hideTag=1&amp;animatedAvatar=1&amp;radius=40&amp;profileBackground=1" width="520" alt="Actividad en Discord / Discord activity">
-  </a>
 </p>
