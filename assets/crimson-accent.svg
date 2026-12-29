@@ -1,10 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="6" viewBox="0 0 960 6" preserveAspectRatio="none">
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="960" height="8" viewBox="0 0 960 8" preserveAspectRatio="none">
   <defs>
     <linearGradient id="crimson-accent">
-      <stop stop-color="#ed6983"/>
-      <stop offset=".5" stop-color="#ae79ec"/>
-      <stop offset="1" stop-color="#78becf"/>
+      <stop stop-color="#ff7598"/>
+      <stop offset=".24" stop-color="#ffbc80"/>
+      <stop offset=".57" stop-color="#c393ff"/>
+      <stop offset="1" stop-color="#7ee8e8"/>
     </linearGradient>
+    <linearGradient id="sheen">
+      <stop stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity=".76"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="bar"><rect width="960" height="8" rx="4"/></clipPath>
+    <style>
+      :target .motion { display: none; }
+    </style>
   </defs>
-  <rect width="960" height="6" rx="3" fill="url(#crimson-accent)"/>
+  <g clip-path="url(#bar)">
+    <rect width="960" height="8" fill="url(#crimson-accent)"/>
+    <rect class="motion" x="-140" width="140" height="8" fill="url(#sheen)">
+      <animate attributeName="x" from="-140" to="960" dur="7s" repeatCount="indefinite"/>
+    </rect>
+  </g>
 </svg>

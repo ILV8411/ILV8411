@@ -1,48 +1,102 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="176" viewBox="0 0 960 176" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="960" height="190" viewBox="0 0 960 190" role="img" aria-labelledby="title description">
   <title id="title">Crimson Eclipse · ILV_8411</title>
   <desc id="description">Aprendiz de desarrollo / Aspiring developer</desc>
   <defs>
-    <linearGradient id="background" x2="1" y2=".4">
-      <stop stop-color="#311a29"/>
-      <stop offset=".56" stop-color="#18121d"/>
-      <stop offset="1" stop-color="#110f18"/>
+    <linearGradient id="sky" x2="1" y2=".46">
+      <stop stop-color="#2d1426"/>
+      <stop offset=".49" stop-color="#1a1225"/>
+      <stop offset="1" stop-color="#101b2c"/>
     </linearGradient>
-    <linearGradient id="accent">
-      <stop stop-color="#842447"/>
-      <stop offset=".3" stop-color="#ed6983"/>
-      <stop offset=".66" stop-color="#ae79ec"/>
-      <stop offset="1" stop-color="#78becf"/>
+    <linearGradient id="name" x2="1" y2=".72">
+      <stop stop-color="#fff5f5"/>
+      <stop offset=".43" stop-color="#ffc4d2"/>
+      <stop offset="1" stop-color="#dfb4ff"/>
     </linearGradient>
-    <radialGradient id="glow">
-      <stop stop-color="#f65379" stop-opacity=".37"/>
-      <stop offset="1" stop-color="#9d508f" stop-opacity="0"/>
+    <linearGradient id="spectrum">
+      <stop stop-color="#ff7795"/>
+      <stop offset=".29" stop-color="#ffc07e"/>
+      <stop offset=".64" stop-color="#be8cff"/>
+      <stop offset="1" stop-color="#73f1ed"/>
+    </linearGradient>
+    <linearGradient id="rim" x1=".2" y1="1" x2=".72" y2="0">
+      <stop stop-color="#a66dfc"/>
+      <stop offset=".38" stop-color="#fc5b8f"/>
+      <stop offset=".78" stop-color="#ff946d"/>
+      <stop offset="1" stop-color="#fff0c2"/>
+    </linearGradient>
+    <radialGradient id="corona">
+      <stop offset=".27" stop-color="#fb467e" stop-opacity=".87"/>
+      <stop offset=".55" stop-color="#bc447e" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#5635a3" stop-opacity="0"/>
     </radialGradient>
-    <clipPath id="frame"><rect x="1" y="1" width="958" height="174" rx="17"/></clipPath>
+    <radialGradient id="nebula">
+      <stop stop-color="#408ba4" stop-opacity=".56"/>
+      <stop offset="1" stop-color="#408ba4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="disc" cx=".72" cy=".24" r=".92">
+      <stop stop-color="#26152c"/>
+      <stop offset=".9" stop-color="#0c0c18"/>
+    </radialGradient>
+    <pattern id="field" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0V26" stroke="#9abce2" stroke-opacity=".09" fill="none"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="958" height="188" rx="17"/></clipPath>
     <style>
-      @media (prefers-reduced-motion: no-preference) {
-        .glow { animation: pulse 5s ease-in-out infinite alternate; }
-      }
-      @keyframes pulse { from { opacity: .63; } to { opacity: 1; } }
+      :target .motion { display: none; }
     </style>
   </defs>
   <g clip-path="url(#frame)">
-    <rect width="960" height="176" fill="url(#background)"/>
-    <circle class="glow" cx="773" cy="86" r="150" fill="url(#glow)"/>
-    <g transform="translate(773 86) rotate(-23)" fill="none">
-      <ellipse rx="108" ry="34" stroke="#e46c9a" stroke-opacity=".42"/>
-      <ellipse rx="130" ry="43" stroke="#be87e3" stroke-opacity=".30" stroke-dasharray="2 6"/>
-      <circle r="49" fill="#1d1422" stroke="#ff8e9f" stroke-width="2"/>
-      <path d="M-108 0a108 34 0 0 0 216 0" stroke="url(#accent)" stroke-width="1.6"/>
-      <circle cx="-86" cy="20" r="3" fill="#acdfe9"/>
-      <circle cx="106" cy="5" r="2" fill="#ffe3c3"/>
+    <rect width="960" height="190" fill="url(#sky)"/>
+    <rect x="522" width="438" height="190" fill="url(#field)"/>
+    <path d="M527 190 651 0M575 190 699 0M868 190 960 46" fill="none" stroke="#bd9dd2" stroke-opacity=".14"/>
+    <ellipse cx="838" cy="97" rx="161" ry="103" fill="url(#nebula)"/>
+    <circle cx="746" cy="93" r="119" fill="url(#corona)"/>
+    <circle class="motion" cx="746" cy="93" r="119" fill="url(#corona)" opacity=".1">
+      <animate attributeName="opacity" values=".1;.5;.1" dur="5.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <g transform="translate(746 93) rotate(-17)" fill="none">
+      <ellipse rx="147" ry="44" stroke="#ae8bee" stroke-opacity=".39" stroke-dasharray="2 6"/>
+      <ellipse rx="123" ry="34" stroke="url(#spectrum)" stroke-opacity=".69"/>
+      <ellipse rx="104" ry="26" stroke="#7197d5" stroke-opacity=".45"/>
     </g>
-    <path d="M865 39h12m-6-6v12M651 126h8m-4-4v8" stroke="#e2abde" stroke-opacity=".78"/>
+    <circle cx="746" cy="93" r="58" fill="none" stroke="#fb497e" stroke-opacity=".23" stroke-width="10"/>
+    <circle cx="746" cy="93" r="56" fill="url(#disc)" stroke="url(#rim)" stroke-width="3"/>
+    <path d="M752 37a56 56 0 0 1 43 28" fill="none" stroke="#ffe0ac" stroke-width="2" stroke-linecap="round"/>
+    <g transform="translate(746 93) rotate(-17)">
+      <path d="M-123 0a123 34 0 0 0 246 0" fill="none" stroke="url(#spectrum)" stroke-width="1.7"/>
+      <circle cx="-97" cy="21" r="2.7" fill="#ffd09b"/>
+      <circle cx="112" cy="-14" r="2.6" fill="#93e9f1"/>
+      <g class="motion">
+        <g>
+          <circle r="8" fill="#7af3ed" opacity=".23"/>
+          <circle r="3.4" fill="#aafbf6"/>
+          <animateMotion path="M-123 0a123 34 0 1 0 246 0a123 34 0 1 0-246 0" dur="8.5s" repeatCount="indefinite"/>
+        </g>
+        <g>
+          <circle r="7" fill="#e899ff" opacity=".24"/>
+          <circle r="2.8" fill="#edc0ff"/>
+          <animateMotion path="M147 0a147 44 0 1 0-294 0a147 44 0 1 0 294 0" dur="11s" repeatCount="indefinite"/>
+        </g>
+      </g>
+    </g>
+
+    <g fill="none" stroke-linecap="round">
+      <path d="M849 32h14m-7-7v14" stroke="#ffd5ab"/>
+      <path d="M602 128h10m-5-5v10" stroke="#a8d7f0"/>
+      <path d="M872 139h8m-4-4v8" stroke="#cda5ff"/>
+      <path class="motion" d="M665 29h10m-5-5v10" stroke="#f9a2c2" opacity=".55">
+        <animate attributeName="opacity" values=".25;.95;.25" dur="4.7s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
     <g font-family="system-ui, Segoe UI, sans-serif">
-      <text x="38" y="42" fill="#ff9bad" font-size="17" font-weight="700" letter-spacing="3">CRIMSON ECLIPSE</text>
-      <text x="35" y="105" fill="#fff1f6" font-size="61" font-weight="750" letter-spacing="-2">ILV_8411</text>
-      <text x="39" y="141" fill="#e2cbd8" font-size="23">Aprendiz de desarrollo · Aspiring developer</text>
+      <text x="38" y="43" fill="#ff9eae" font-size="17" font-weight="700" letter-spacing="3">CRIMSON ECLIPSE</text>
+      <text x="34" y="110" fill="url(#name)" font-size="65" font-weight="750" letter-spacing="-2">ILV_8411</text>
+      <text x="39" y="147" fill="#f0d7e8" font-size="23">Aprendiz de desarrollo · Aspiring developer</text>
     </g>
-    <rect y="171" width="960" height="5" fill="url(#accent)"/>
+    <rect x="38" y="163" width="99" height="2" rx="1" fill="url(#spectrum)"/>
+    <rect y="185" width="960" height="5" fill="url(#spectrum)"/>
   </g>
-  <rect x="1" y="1" width="958" height="174" rx="17" fill="none" stroke="#4c3044" stroke-width="2"/>
+  <rect x="1" y="1" width="958" height="188" rx="17" fill="none" stroke="#653954" stroke-width="2"/>
 </svg>

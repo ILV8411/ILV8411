@@ -3,19 +3,22 @@
 </p>
 
 <p align="center">
-  <img src="./assets/crimson-title.svg" width="100%" alt="Crimson Eclipse · ILV_8411 · Aprendiz de desarrollo / Aspiring developer">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/crimson-title.svg#still">
+    <img src="./assets/crimson-title.svg" width="100%" alt="Crimson Eclipse · ILV_8411 · Aprendiz de desarrollo / Aspiring developer">
+  </picture>
 </p>
 
 <a name="menu"></a>
 
 <p align="center">
-  <a href="#sobre-mi"><strong>Sobre mí</strong></a> ·
-  <a href="#repositorios"><strong>Repositorios</strong></a> ·
-  <a href="#tecnologias"><strong>Tecnologías</strong></a> ·
-  <a href="#laboratorio"><strong>Laboratorio</strong></a> ·
-  <a href="#actividad"><strong>Actividad</strong></a> ·
-  <a href="#comentarios"><strong>Comentarios</strong></a> ·
-  <a href="#contacto"><strong>Contáctame</strong></a>
+  <a href="#sobre-mi"><img src="https://img.shields.io/badge/Sobre%20m%C3%AD-B23B59?style=for-the-badge" alt="Sobre mí"></a> ·
+  <a href="#repositorios"><img src="https://img.shields.io/badge/Repositorios-6941A5?style=for-the-badge" alt="Repositorios"></a> ·
+  <a href="#tecnologias"><img src="https://img.shields.io/badge/Tecnolog%C3%ADas-285E98?style=for-the-badge" alt="Tecnologías"></a> ·
+  <a href="#laboratorio"><img src="https://img.shields.io/badge/Laboratorio-84551F?style=for-the-badge" alt="Laboratorio"></a> ·
+  <a href="#actividad"><img src="https://img.shields.io/badge/Actividad-246B68?style=for-the-badge" alt="Actividad"></a> ·
+  <a href="#comentarios"><img src="https://img.shields.io/badge/Comentarios-864176?style=for-the-badge" alt="Comentarios"></a> ·
+  <a href="#contacto"><img src="https://img.shields.io/badge/Cont%C3%A1ctame-9C3F53?style=for-the-badge" alt="Contáctame"></a>
 </p>
 
 <p align="center">
@@ -58,7 +61,10 @@
 ## Tecnologías y herramientas / Technologies & tools
 
 <p align="center">
-  <img src="./assets/learning.svg" width="100%" alt="Python · HTML · CSS">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/learning.svg#still">
+    <img src="./assets/learning.svg" width="100%" alt="Python · HTML · CSS">
+  </picture>
 </p>
 
 **Entorno / Environment** · Visual Studio Code · Git · GitHub
@@ -119,16 +125,19 @@ El banner se repite en bucle. / The banner loops.
 <details>
 <summary><strong>CSS</strong> · Crear un degradado / Make a gradient</summary>
 
-Tres colores del tema en una sola línea. / Three colors from the theme in one line.
+Cuatro colores del tema en una sola línea. / Four colors from the theme in one line.
 
 ```css
 .acento {
   height: 4px;
-  background: linear-gradient(90deg, #ed6983, #ae79ec, #78becf);
+  background: linear-gradient(90deg, #ff7598, #ffbc80, #c393ff, #7ee8e8);
 }
 ```
 
-<img src="./assets/crimson-accent.svg" width="100%" alt="Degradado de coral, violeta y cian / Coral, violet, and cyan gradient">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/crimson-accent.svg#still">
+  <img src="./assets/crimson-accent.svg" width="100%" alt="Degradado de coral, ámbar, violeta y cian / Coral, amber, violet, and cyan gradient">
+</picture>
 
 </details>
 
@@ -191,7 +200,10 @@ Deja un saludo, una pregunta o una sugerencia en mi libro de visitas. / Leave a 
 [Encuéntrame en Discord / Find me on Discord](https://discord.com/users/1071858457747148890) · [GitHub](https://github.com/ILV8411)
 
 <p align="center">
-  <img width="100%" src="./assets/crimson-accent.svg" alt="">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/crimson-accent.svg#still">
+    <img width="100%" src="./assets/crimson-accent.svg" alt="">
+  </picture>
 </p>
 
 <p align="center">
