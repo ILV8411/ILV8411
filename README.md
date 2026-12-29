@@ -34,7 +34,9 @@ Las cuatro cifras de `ILV_8411` son instrucciones. Si las sigues con un lápiz, 
 
 <p align="center">
 <picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/sello-movil.svg#still">
   <source media="(max-width: 600px)" srcset="./assets/sello-movil.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sello.svg#still">
   <img src="./assets/sello.svg" width="100%" alt="Sello 8411. Ocho pétalos entrelazados, cuatro órbitas concéntricas, un solo trazo y una vuelta completa.">
 </picture>
 </p>
