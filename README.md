@@ -16,6 +16,7 @@
 <a name="menu"></a>
 
 <p align="center">
+  <a href="#sobre-mi"><img src="https://img.shields.io/badge/Sobre%20m%C3%AD-B23B59?style=for-the-badge" alt="Sobre mí"></a> ·
   <a href="#repositorios"><img src="https://img.shields.io/badge/Repositorios-6941A5?style=for-the-badge" alt="Repositorios"></a> ·
   <a href="#tecnologias"><img src="https://img.shields.io/badge/Tecnolog%C3%ADas-285E98?style=for-the-badge" alt="Tecnologías"></a> ·
   <a href="#laboratorio"><img src="https://img.shields.io/badge/Laboratorio-84551F?style=for-the-badge" alt="Laboratorio"></a> ·
@@ -32,6 +33,20 @@
   <a href="https://discord.com/users/1071858457747148890"><img src="https://img.shields.io/badge/Discord-Contact-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white&amp;labelColor=181420" alt="Contacto en Discord / Discord contact"></a>
   <a href="https://github.com/ILV8411?tab=followers"><img src="https://img.shields.io/github/followers/ILV8411?style=for-the-badge&amp;logo=github&amp;label=Followers&amp;color=B52F50&amp;labelColor=181420" alt="Seguidores en GitHub / GitHub followers"></a>
   <img src="https://komarev.com/ghpvc/?username=ILV8411&amp;style=for-the-badge&amp;color=990000&amp;label=PROFILE+VIEWS" alt="Visitas del perfil / Profile views">
+</p>
+
+<a name="sobre-mi"></a>
+
+## Sobre mí / About me
+
+**ES** · ¡Hola! Soy **ILV_8411**, un aprendiz de programación explorando el mundo del desarrollo. Actualmente estoy aprendiendo Python y desarrollo web, experimentando con nuevas tecnologías y convirtiendo ideas en proyectos. Me interesan especialmente la automatización, Discord y los videojuegos.
+
+**EN** · Hey! I'm **ILV_8411**, an aspiring developer exploring the world of programming. I'm currently learning Python and web development, experimenting with new technologies and discovering how to turn ideas into real projects. I'm particularly interested in automation, Discord, and gaming-related development.
+
+<p>
+  <img src="https://img.shields.io/badge/Current_Status-Learning-E85670?style=flat-square&amp;labelColor=181420" alt="En aprendizaje / Learning">
+  <img src="https://img.shields.io/badge/Focus-Development-A67BE4?style=flat-square&amp;labelColor=181420" alt="Desarrollo / Development">
+  <img src="https://img.shields.io/badge/Mindset-Never_Stop_Learning-73CADA?style=flat-square&amp;labelColor=181420" alt="Seguir aprendiendo / Never stop learning">
 </p>
 
 <a name="repositorios"></a>
