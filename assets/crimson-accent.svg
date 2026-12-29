@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="6" viewBox="0 0 960 6" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="crimson-accent">
+      <stop stop-color="#ed6983"/>
+      <stop offset=".5" stop-color="#ae79ec"/>
+      <stop offset="1" stop-color="#78becf"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="6" rx="3" fill="url(#crimson-accent)"/>
+</svg>

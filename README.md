@@ -1,191 +1,209 @@
-<!--
-    ILV_8411 | GitHub Profile
-    Theme: Crimson Eclipse
--->
-
 <p align="center">
   <img src="./assets/eclipse-banner-hechizo.gif" width="100%" alt="Eclipse rojo animado con una hechicera y un perro / Animated red eclipse with a sorceress and a dog">
 </p>
 
-<h1 align="center">ILV_8411</h1>
-<p align="center"><b>Aprendiz de desarrollo · Aspiring Developer</b></p>
+<p align="center">
+  <img src="./assets/crimson-title.svg" width="100%" alt="Crimson Eclipse · ILV_8411 · Aprendiz de desarrollo / Aspiring developer">
+</p>
 
-<div align="center">
+<a name="menu"></a>
+
+<p align="center">
+  <a href="#sobre-mi"><strong>Sobre mí</strong></a> ·
+  <a href="#repositorios"><strong>Repositorios</strong></a> ·
+  <a href="#tecnologias"><strong>Tecnologías</strong></a> ·
+  <a href="#laboratorio"><strong>Laboratorio</strong></a> ·
+  <a href="#actividad"><strong>Actividad</strong></a> ·
+  <a href="#comentarios"><strong>Comentarios</strong></a> ·
+  <a href="#contacto"><strong>Contáctame</strong></a>
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=19&amp;duration=3000&amp;pause=1200&amp;color=FF657D&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Welcome+to+my+digital+universe;Bienvenido+a+mi+universo+digital;Turning+curiosity+into+code;De+la+curiosidad+al+c%C3%B3digo;Exploring+the+world+of+development;Always+learning.+Always+building." alt="De la curiosidad al código / Turning curiosity into code">
-  <p>
-    <a href="https://github.com/ILV8411?tab=followers">
-      <img src="https://img.shields.io/github/followers/ILV8411?style=for-the-badge&amp;logo=github&amp;label=Followers&amp;color=B52F50&amp;labelColor=181420" alt="Seguidores en GitHub / GitHub followers">
-    </a>
-    <a href="https://discord.com/users/1071858457747148890">
-      <img src="https://img.shields.io/badge/Discord-Contact-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white&amp;labelColor=181420" alt="Contacto en Discord / Discord contact">
-    </a>
-    <img src="https://komarev.com/ghpvc/?username=ILV8411&amp;style=for-the-badge&amp;color=990000&amp;label=PROFILE+VIEWS" alt="Visitas del perfil / Profile views">
-  </p>
-  <img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:302052,45:B52F50,74:FF657D,100:FF9D8B&amp;height=3" width="100%" alt="">
-</div>
+</p>
 
-<!-- ABOUT ME -->
+<p align="center">
+  <a href="https://discord.com/users/1071858457747148890"><img src="https://img.shields.io/badge/Discord-Contact-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white&amp;labelColor=181420" alt="Contacto en Discord / Discord contact"></a>
+  <a href="https://github.com/ILV8411?tab=followers"><img src="https://img.shields.io/github/followers/ILV8411?style=for-the-badge&amp;logo=github&amp;label=Followers&amp;color=B52F50&amp;labelColor=181420" alt="Seguidores en GitHub / GitHub followers"></a>
+  <img src="https://komarev.com/ghpvc/?username=ILV8411&amp;style=for-the-badge&amp;color=990000&amp;label=PROFILE+VIEWS" alt="Visitas del perfil / Profile views">
+</p>
 
-## 🌑 Sobre mí / About Me
+<a name="sobre-mi"></a>
 
-### 🇬🇧 English
+## Sobre mí / About me
 
-Hey! I'm **ILV_8411**, an aspiring developer exploring the world of programming.
+**ES** · ¡Hola! Soy **ILV_8411**, un aprendiz de programación explorando el mundo del desarrollo. Actualmente estoy aprendiendo Python y desarrollo web, experimentando con nuevas tecnologías y convirtiendo ideas en proyectos. Me interesan especialmente la automatización, Discord y los videojuegos.
 
-I'm currently learning Python and web development, experimenting with new technologies and discovering how to turn ideas into real projects.
+**EN** · Hey! I'm **ILV_8411**, an aspiring developer exploring the world of programming. I'm currently learning Python and web development, experimenting with new technologies and discovering how to turn ideas into real projects. I'm particularly interested in automation, Discord, and gaming-related development.
 
-I'm particularly interested in automation, Discord and gaming-related development.
+<p>
+  <img src="https://img.shields.io/badge/Current_Status-Learning-E85670?style=flat-square&amp;labelColor=181420" alt="En aprendizaje / Learning">
+  <img src="https://img.shields.io/badge/Focus-Development-A67BE4?style=flat-square&amp;labelColor=181420" alt="Desarrollo / Development">
+  <img src="https://img.shields.io/badge/Mindset-Never_Stop_Learning-73CADA?style=flat-square&amp;labelColor=181420" alt="Seguir aprendiendo / Never stop learning">
+</p>
 
-### 🇪🇸 Español
+<a name="repositorios"></a>
 
-¡Hola! Soy **ILV_8411**, un aprendiz de programación explorando el mundo del desarrollo.
+## Repositorios públicos / Public repositories
 
-Actualmente estoy aprendiendo Python y desarrollo web, experimentando con nuevas tecnologías y convirtiendo ideas en proyectos.
+> **[ILV8411 / ILV8411](https://github.com/ILV8411/ILV8411)**
+>
+> README de perfil bilingüe con banner animado e información sobre mis intereses.  
+> Bilingual profile README with an animated banner and an overview of my interests.
+>
+> [Ver repositorio / View repository](https://github.com/ILV8411/ILV8411) · [Historial / History](https://github.com/ILV8411/ILV8411/commits/main/)
 
-Me interesan especialmente la automatización, Discord y los videojuegos.
+<a name="tecnologias"></a>
 
-<div align="center">
+## Tecnologías y herramientas / Technologies & tools
 
-  <img src="https://img.shields.io/badge/Current_Status-Learning-E85670?style=flat-square&amp;labelColor=181420" alt="En aprendizaje / Learning" />
-  <img src="https://img.shields.io/badge/Focus-Development-A67BE4?style=flat-square&amp;labelColor=181420" alt="Desarrollo / Development" />
-  <img src="https://img.shields.io/badge/Mindset-Never_Stop_Learning-73CADA?style=flat-square&amp;labelColor=181420" alt="Seguir aprendiendo / Never stop learning" />
+<p align="center">
+  <img src="./assets/learning.svg" width="100%" alt="Python · HTML · CSS">
+</p>
 
-</div>
+**Entorno / Environment** · Visual Studio Code · Git · GitHub
 
-<!-- TECHNOLOGIES -->
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github&amp;theme=dark" width="130" alt="Visual Studio Code, Git y GitHub / Visual Studio Code, Git and GitHub">
+</p>
 
-## ⚡ Tecnologías y herramientas / Technologies & Tools
+## Mis intereses / My interests
 
-<div align="center">
+| Área / Area | Qué me interesa / What interests me |
+| --- | --- |
+| **Automatización / Automation** | Simplificar tareas / Making things easier |
+| **Discord** | Comunidades y bots / Communities and bots |
+| **Desarrollo web / Web development** | Crear experiencias / Creating experiences |
+| **Videojuegos / Gaming** | Explorar mundos virtuales / Exploring virtual worlds |
 
-  <h3>Lenguajes / Languages</h3>
+<a name="laboratorio"></a>
 
-  <img src="./assets/learning.svg" width="100%" alt="Python · HTML · CSS" />
+## Laboratorio / Learning lab
 
-  <h3>Entorno de desarrollo / Development Environment</h3>
+<details>
+<summary><strong>Python</strong> · Filtrar archivos / Filter files</summary>
 
-  <img src="https://skillicons.dev/icons?i=vscode,git,github&amp;theme=dark" alt="Visual Studio Code, Git y GitHub / Visual Studio Code, Git and GitHub" />
+Selecciona los archivos que terminan en `.gif`. / Keep only files ending in `.gif`.
 
-  <h3>Explorando / Exploring</h3>
+```python
+archivos = ["banner.gif", "README.md", "icono.svg"]
+animados = [a for a in archivos if a.endswith(".gif")]
+print(animados)
+```
 
-  <img src="https://img.shields.io/badge/Web_Development-18181B?style=for-the-badge&amp;logo=html5&amp;logoColor=FF9D8B" alt="Desarrollo web / Web Development" />
-  <img src="https://img.shields.io/badge/Automation-18181B?style=for-the-badge&amp;logo=githubactions&amp;logoColor=94E1F2" alt="Automatización / Automation" />
-  <img src="https://img.shields.io/badge/Discord-18181B?style=for-the-badge&amp;logo=discord&amp;logoColor=C8A9FF" alt="Discord" />
+**Resultado / Output** · `['banner.gif']`
 
-</div>
+</details>
 
-<!-- INTERESTS -->
+<details>
+<summary><strong>HTML</strong> · Abrir una nota / Open a note</summary>
 
-## 🔥 Mis intereses / My Interests
+Un desplegable con HTML. / A disclosure built with HTML.
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://skillicons.dev/icons?i=python&amp;theme=dark" width="44" alt="">
-      <br><b>Automatización / Automation</b>
-      <br><sub>Simplificar tareas / Making things easier</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="https://skillicons.dev/icons?i=discord&amp;theme=dark" width="44" alt="">
-      <br><b>Discord</b>
-      <br><sub>Comunidades y bots / Communities &amp; bots</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://skillicons.dev/icons?i=html&amp;theme=dark" width="44" alt="">
-      <br><b>Desarrollo web / Web Development</b>
-      <br><sub>Crear experiencias / Creating experiences</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="https://skillicons.dev/icons?i=unity&amp;theme=dark" width="44" alt="">
-      <br><b>Videojuegos / Gaming</b>
-      <br><sub>Explorar mundos virtuales / Exploring virtual worlds</sub>
-    </td>
-  </tr>
-</table>
+```html
+<details>
+  <summary>Ver nota</summary>
+  <p>El banner se repite en bucle.</p>
+</details>
+```
 
-<!-- ROADMAP -->
+<details>
+<summary>Probar el ejemplo / Try it</summary>
 
-## 🎯 Ruta de aprendizaje / Learning Roadmap
+El banner se repite en bucle. / The banner loops.
 
-| Objetivo / Goal | Estado / Status |
-|:---|:---|
-| Aprender los fundamentos de Python / Learn Python fundamentals | 🟡 En curso / In progress |
-| Explorar HTML y CSS / Explore HTML and CSS | 🟡 En curso / In progress |
-| Crear proyectos propios / Build my own projects | 🔴 Pendiente / Upcoming |
-| Explorar el desarrollo de bots para Discord / Explore Discord bot development | 🔴 Pendiente / Upcoming |
-| Contribuir a proyectos de código abierto / Contribute to open-source projects | 🔴 Pendiente / Upcoming |
-| Seguir mejorando cada día / Continue improving every day | ♾️ Continuo / Ongoing |
+</details>
 
-<!-- GITHUB STATISTICS -->
+</details>
 
-## 📊 Estadísticas de GitHub / GitHub Dashboard
+<details>
+<summary><strong>CSS</strong> · Crear un degradado / Make a gradient</summary>
 
-<div align="center">
+Tres colores del tema en una sola línea. / Three colors from the theme in one line.
 
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ILV8411&amp;theme=github_dark&amp;bg_color=0D1117&amp;title_color=FF657D&amp;icon_color=94E1F2&amp;animation=load" alt="Estadísticas de GitHub / GitHub statistics" />
+```css
+.acento {
+  height: 4px;
+  background: linear-gradient(90deg, #ed6983, #ae79ec, #78becf);
+}
+```
 
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ILV8411&amp;theme=github_dark&amp;bg_color=0D1117&amp;title_color=C8A9FF&amp;animation=draw" alt="Lenguajes por repositorio / Languages by repository" />
+<img src="./assets/crimson-accent.svg" width="100%" alt="Degradado de coral, violeta y cian / Coral, violet, and cyan gradient">
 
-  <br /><br />
+</details>
 
-  <img width="75%" src="https://streak-stats.demolab.com?user=ILV8411&amp;hide_border=true&amp;background=0D1117&amp;ring=FF657D&amp;fire=FF9D8B&amp;currStreakLabel=FF657D&amp;sideLabels=C9D1D9&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;dates=8B949E" alt="Racha de GitHub / GitHub streak" />
+<details>
+<summary>Recursos de aprendizaje / Learning resources</summary>
 
-</div>
+- [Tutorial oficial de Python](https://docs.python.org/es/3/tutorial/)
+- [Estructura HTML en MDN](https://developer.mozilla.org/es/docs/Learn_web_development/Core/Structuring_content)
+- [Fundamentos de CSS en MDN](https://developer.mozilla.org/es/docs/Learn_web_development/Core/Styling_basics)
+- [Libro Pro Git en español](https://git-scm.com/book/es/v2)
 
-<!-- ACTIVITY GRAPH -->
+</details>
 
-## 📈 Actividad de contribución / Contribution Activity
+<a name="actividad"></a>
 
-<div align="center">
+## Actividad / Activity
 
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ILV8411&amp;bg_color=0D1117&amp;color=FF657D&amp;line=E85670&amp;point=FFD2AC&amp;area=true&amp;area_color=B52F50&amp;hide_border=true&amp;custom_title=Development%20Activity" alt="Gráfico de contribuciones / Contribution activity graph" />
+[Ver calendario de contribuciones en GitHub / View my GitHub contribution calendar](https://github.com/ILV8411?tab=overview#js-contribution-activity-description)
 
-</div>
+<details>
+<summary>Estadísticas de GitHub / GitHub dashboard</summary>
 
-[Repositorios públicos / Public repositories](https://github.com/ILV8411?tab=repositories&type=source) · [Contribuciones en GitHub / Contributions on GitHub](https://github.com/ILV8411?tab=overview)
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ILV8411&amp;theme=github_dark&amp;bg_color=0D1117&amp;title_color=FF657D&amp;icon_color=94E1F2&amp;animation=load" alt="Estadísticas de GitHub / GitHub stats">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ILV8411&amp;theme=github_dark&amp;bg_color=0D1117&amp;title_color=C8A9FF&amp;animation=draw" alt="Lenguajes por repositorio / Languages by repository">
+</p>
+<p align="center">
+  <img width="75%" src="https://streak-stats.demolab.com?user=ILV8411&amp;hide_border=true&amp;background=0D1117&amp;ring=FF657D&amp;fire=FF9D8B&amp;currStreakLabel=FF657D&amp;sideLabels=C9D1D9&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;dates=8B949E" alt="Racha de GitHub / GitHub streak">
+</p>
 
-<!-- CONTACT -->
+</details>
 
-## 🔗 Contacto / Connect With Me
+<details>
+<summary>Gráfico de contribuciones / Contribution graph</summary>
 
-<div align="center">
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ILV8411&amp;bg_color=0D1117&amp;color=FF657D&amp;line=E85670&amp;point=FFD2AC&amp;area=true&amp;area_color=B52F50&amp;hide_border=true&amp;custom_title=Development%20Activity" alt="Gráfico de contribuciones / Contribution activity graph">
+</p>
 
+</details>
+
+<a name="comentarios"></a>
+
+## Comentarios / Guestbook
+
+Deja un saludo, una pregunta o una sugerencia en mi libro de visitas. / Leave a hello, a question, or a suggestion in my guestbook.
+
+[**Dejar un comentario / Leave a comment ↗**](https://github.com/ILV8411/ILV8411/issues/1)
+
+<a name="contacto"></a>
+
+## Contacto / Contact
+
+<p align="center">
   <a href="https://discord.com/users/1071858457747148890">
-    <img src="https://statusbanner.com/banner/aurora-glass/1071858457747148890.svg?hideTag=1&amp;animatedAvatar=1&amp;radius=40&amp;profileBackground=1" width="520" alt="Actividad en Discord / Discord activity" />
+    <img src="https://statusbanner.com/banner/aurora-glass/1071858457747148890.svg?hideTag=1&amp;animatedAvatar=1&amp;radius=40&amp;profileBackground=1" width="520" alt="Actividad en Discord / Discord activity">
   </a>
+</p>
 
-  <br /><br />
+[Encuéntrame en Discord / Find me on Discord](https://discord.com/users/1071858457747148890) · [GitHub](https://github.com/ILV8411)
 
-  <a href="https://discord.com/users/1071858457747148890">
-    <img src="https://img.shields.io/badge/Discord-Add_Me-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Discord profile" />
-  </a>
+<p align="center">
+  <img width="100%" src="./assets/crimson-accent.svg" alt="">
+</p>
 
-  <a href="https://github.com/ILV8411">
-    <img src="https://img.shields.io/badge/GitHub-ILV8411-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub profile" />
-  </a>
-
-  <p><a href="https://discord.com/users/1071858457747148890">Encuéntrame en Discord / Find me on Discord</a></p>
-
-  <img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:302052,45:B52F50,74:FF657D,100:FF9D8B&amp;height=3" width="100%" alt="" />
-
-  <br />
-
-  <h3>Every expert was once a beginner.</h3>
-  <p>Toda persona experta empezó como principiante.</p>
-
+<p align="center">
+  <strong>Toda persona experta empezó como principiante.</strong><br>
+  Every expert was once a beginner.<br>
+  <sub>Mantén la curiosidad. Sigue aprendiendo. Crea algo que te importe.</sub><br>
   <sub>Stay curious. Keep learning. Build something meaningful.</sub>
-  <br>
-  <sub>Mantén la curiosidad. Sigue aprendiendo. Crea algo que te importe.</sub>
+</p>
 
-  <br /><br />
+<p align="center">
+  <img src="https://img.shields.io/badge/BUILT_WITH-PASSION-FF3333?style=flat-square&amp;labelColor=181420&amp;logo=github" alt="Hecho con pasión / Built with passion">
+  <img src="https://img.shields.io/badge/THEME-CRIMSON_ECLIPSE-990000?style=flat-square&amp;labelColor=181420" alt="Crimson Eclipse">
+</p>
 
-  <img src="https://img.shields.io/badge/BUILT_WITH-PASSION-FF3333?style=flat-square&amp;labelColor=181420&amp;logo=github" alt="Hecho con pasión / Built with passion" />
-  <img src="https://img.shields.io/badge/THEME-CRIMSON_ECLIPSE-990000?style=flat-square&amp;labelColor=181420" alt="Crimson Eclipse" />
-
-  <br /><br />
-
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:241632,48:7C253E,75:E85670,100:FF9D8B&amp;height=110&amp;section=footer" width="100%" alt="" />
-
-</div>
+[↑ Volver al menú / Back to the menu](#menu)
