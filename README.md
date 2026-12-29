@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <sub><a href="https://raw.githubusercontent.com/ILV8411/ILV8411/main/assets/eclipse-banner-hechizo.gif">Ver banner en bucle / Watch the looping banner</a></sub>
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/crimson-title.svg#still">
     <img src="./assets/crimson-title.svg" width="100%" alt="Crimson Eclipse · ILV_8411 · Aprendiz de desarrollo / Aspiring developer">
