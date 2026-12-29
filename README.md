@@ -86,7 +86,8 @@
 
 ## Laboratorio / Learning lab
 
-### Python · Filtrar archivos / Filter files
+<details>
+<summary><strong>Python</strong> · Filtrar archivos / Filter files</summary>
 
 Selecciona los archivos que terminan en `.gif`. / Keep only files ending in `.gif`.
 
@@ -98,7 +99,10 @@ print(animados)
 
 **Resultado / Output** · `['banner.gif']`
 
-### HTML · Abrir una nota / Open a note
+</details>
+
+<details>
+<summary><strong>HTML</strong> · Abrir una nota / Open a note</summary>
 
 Un desplegable con HTML. / A disclosure built with HTML.
 
@@ -109,11 +113,17 @@ Un desplegable con HTML. / A disclosure built with HTML.
 </details>
 ```
 
-**Resultado / Output**
+<details>
+<summary>Probar el ejemplo / Try it</summary>
 
 El banner se repite en bucle. / The banner loops.
 
-### CSS · Crear un degradado / Make a gradient
+</details>
+
+</details>
+
+<details>
+<summary><strong>CSS</strong> · Crear un degradado / Make a gradient</summary>
 
 Cuatro colores del tema en una sola línea. / Four colors from the theme in one line.
 
@@ -129,12 +139,17 @@ Cuatro colores del tema en una sola línea. / Four colors from the theme in one 
   <img src="./assets/crimson-accent.svg" width="100%" alt="Degradado de coral, ámbar, violeta y cian / Coral, amber, violet, and cyan gradient">
 </picture>
 
-### Recursos de aprendizaje / Learning resources
+</details>
+
+<details>
+<summary>Recursos de aprendizaje / Learning resources</summary>
 
 - [Tutorial oficial de Python](https://docs.python.org/es/3/tutorial/)
 - [Estructura HTML en MDN](https://developer.mozilla.org/es/docs/Learn_web_development/Core/Structuring_content)
 - [Fundamentos de CSS en MDN](https://developer.mozilla.org/es/docs/Learn_web_development/Core/Styling_basics)
 - [Libro Pro Git en español](https://git-scm.com/book/es/v2)
+
+</details>
 
 <a name="actividad"></a>
 
@@ -142,7 +157,8 @@ Cuatro colores del tema en una sola línea. / Four colors from the theme in one 
 
 [Ver calendario de contribuciones en GitHub / View my GitHub contribution calendar](https://github.com/ILV8411?tab=overview#js-contribution-activity-description)
 
-### Estadísticas de GitHub / GitHub dashboard
+<details>
+<summary>Estadísticas de GitHub / GitHub dashboard</summary>
 
 <p align="center">
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ILV8411&amp;theme=github_dark&amp;bg_color=0D1117&amp;title_color=FF657D&amp;icon_color=94E1F2&amp;animation=load" alt="Estadísticas de GitHub / GitHub stats">
@@ -152,11 +168,16 @@ Cuatro colores del tema en una sola línea. / Four colors from the theme in one 
   <img width="75%" src="https://streak-stats.demolab.com?user=ILV8411&amp;hide_border=true&amp;background=0D1117&amp;ring=FF657D&amp;fire=FF9D8B&amp;currStreakLabel=FF657D&amp;sideLabels=C9D1D9&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;dates=8B949E" alt="Racha de GitHub / GitHub streak">
 </p>
 
-### Gráfico de contribuciones / Contribution graph
+</details>
+
+<details>
+<summary>Gráfico de contribuciones / Contribution graph</summary>
 
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ILV8411&amp;bg_color=0D1117&amp;color=FF657D&amp;line=E85670&amp;point=FFD2AC&amp;area=true&amp;area_color=B52F50&amp;hide_border=true&amp;custom_title=Development%20Activity" alt="Gráfico de contribuciones / Contribution activity graph">
 </p>
+
+</details>
 
 <a name="comentarios"></a>
 
