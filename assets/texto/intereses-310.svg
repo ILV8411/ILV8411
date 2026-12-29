@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="310" height="314" viewBox="0 0 310 314">
+<style>svg{color:#b31525}text{fill:currentColor;font-family:Arial,Helvetica,sans-serif}@media(prefers-color-scheme:dark){svg{color:#ff6157}}</style>
+<text x="7.0" y="20" font-size="14" textLength="73.9" lengthAdjust="spacingAndGlyphs"><tspan font-weight="700">Área</tspan> <tspan font-weight="700">/</tspan> <tspan font-weight="700">Area</tspan></text>
+<text x="140.0" y="20" font-size="14" textLength="154.8" lengthAdjust="spacingAndGlyphs"><tspan font-weight="700">Qué</tspan> <tspan font-weight="700">me</tspan> <tspan font-weight="700">interesa</tspan> <tspan font-weight="700">/</tspan> <tspan font-weight="700">What</tspan></text>
+<text x="140.0" y="41" font-size="14" textLength="82.5" lengthAdjust="spacingAndGlyphs"><tspan font-weight="700">interests</tspan> <tspan font-weight="700">me</tspan></text>
+<rect x=".5" y="0.5" width="309" height="54" fill="none" stroke="currentColor" stroke-opacity=".3"/>
+<text x="7.0" y="74" font-size="14" textLength="112.0" lengthAdjust="spacingAndGlyphs"><tspan font-weight="700">Automatización</tspan> <tspan font-weight="700">/</tspan></text>
+<text x="7.0" y="95" font-size="14" textLength="77.8" lengthAdjust="spacingAndGlyphs"><tspan font-weight="700">Automation</tspan></text>
+<text x="140.0" y="74" font-size="14" textLength="115.1" lengthAdjust="spacingAndGlyphs">Simplificar tareas /</text>
+<text x="140.0" y="95" font-size="14" textLength="128.4" lengthAdjust="spacingAndGlyphs">Making things easier</text>
+<rect x=".5" y="54.5" width="309" height="54" fill="none" stroke="currentColor" stroke-opacity=".3"/>
+<text x="7.0" y="128" font-size="14" textLength="52.1" lengthAdjust="spacingAndGlyphs"><tspan font-weight="700">Discord</tspan></text>
+<text x="140.0" y="128" font-size="14" textLength="135.4" lengthAdjust="spacingAndGlyphs">Comunidades y bots /</text>
+<text x="140.0" y="149" font-size="14" textLength="139.3" lengthAdjust="spacingAndGlyphs">Communities and bots</text>
+<rect x=".5" y="108.5" width="309" height="54" fill="none" stroke="currentColor" stroke-opacity=".3"/>
+<text x="7.0" y="182" font-size="14" textLength="108.1" lengthAdjust="spacingAndGlyphs"><tspan font-weight="700">Desarrollo</tspan> <tspan font-weight="700">web</tspan> <tspan font-weight="700">/</tspan></text>
+<text x="7.0" y="203" font-size="14" textLength="29.3" lengthAdjust="spacingAndGlyphs"><tspan font-weight="700">Web</tspan></text>
+<text x="7.0" y="224" font-size="14" textLength="86.4" lengthAdjust="spacingAndGlyphs"><tspan font-weight="700">development</tspan></text>
+<text x="140.0" y="182" font-size="14" textLength="125.3" lengthAdjust="spacingAndGlyphs">Crear experiencias /</text>
+<text x="140.0" y="203" font-size="14" textLength="132.3" lengthAdjust="spacingAndGlyphs">Creating experiences</text>
+<rect x=".5" y="162.5" width="309" height="75" fill="none" stroke="currentColor" stroke-opacity=".3"/>
+<text x="7.0" y="257" font-size="14" textLength="90.8" lengthAdjust="spacingAndGlyphs"><tspan font-weight="700">Videojuegos</tspan> <tspan font-weight="700">/</tspan></text>
+<text x="7.0" y="278" font-size="14" textLength="52.1" lengthAdjust="spacingAndGlyphs"><tspan font-weight="700">Gaming</tspan></text>
+<text x="140.0" y="257" font-size="14" textLength="105.8" lengthAdjust="spacingAndGlyphs">Explorar mundos</text>
+<text x="140.0" y="278" font-size="14" textLength="122.2" lengthAdjust="spacingAndGlyphs">virtuales / Exploring</text>
+<text x="140.0" y="299" font-size="14" textLength="81.7" lengthAdjust="spacingAndGlyphs">virtual worlds</text>
+<rect x=".5" y="237.5" width="309" height="75" fill="none" stroke="currentColor" stroke-opacity=".3"/>
+<path d="M133 0V312" stroke="currentColor" stroke-opacity=".3"/>
+</svg>

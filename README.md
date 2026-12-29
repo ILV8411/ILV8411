@@ -8,13 +8,12 @@
 
 <h3><img src="./assets/titulos/sobre-mi.svg" width="216" alt="Sobre mí / About me"></h3>
 
-**Bienvenido a mi universo digital.**
-
-**ES** · ¡Hola! Soy **ILV_8411**, un aprendiz de programación explorando el mundo del desarrollo. Actualmente estoy aprendiendo Python y desarrollo web, experimentando con nuevas tecnologías y convirtiendo ideas en proyectos. Me interesan especialmente la automatización, Discord y los videojuegos.
-
-**Welcome to my digital universe.**
-
-**EN** · Hey! I'm **ILV_8411**, an aspiring developer exploring the world of programming. I'm currently learning Python and web development, experimenting with new technologies and discovering how to turn ideas into real projects. I'm particularly interested in automation, Discord, and gaming-related development.
+<picture>
+  <source media="(max-width: 470px)" srcset="./assets/texto/presentacion-310.svg">
+  <source media="(max-width: 630px), (min-width: 768px) and (max-width: 920px)" srcset="./assets/texto/presentacion-440.svg">
+  <source media="(max-width: 1110px)" srcset="./assets/texto/presentacion-580.svg">
+  <img src="./assets/texto/presentacion-824.svg" width="100%" alt="Bienvenido a mi universo digital. ES · ¡Hola! Soy ILV_8411, un aprendiz de programación explorando el mundo del desarrollo. Actualmente estoy aprendiendo Python y desarrollo web, experimentando con nuevas tecnologías y convirtiendo ideas en proyectos. Me interesan especialmente la automatización, Discord y los videojuegos. Welcome to my digital universe. EN · Hey! I&#x27;m ILV_8411, an aspiring developer exploring the world of programming. I&#x27;m currently learning Python and web development, experimenting with new technologies and discovering how to turn ideas into real projects. I&#x27;m particularly interested in automation, Discord, and gaming-related development.">
+</picture>
 
 <a name="repositorios"></a>
 
@@ -22,9 +21,12 @@
 
 > **[ILV8411 / ILV8411](https://github.com/ILV8411/ILV8411)**
 >
-> README de perfil bilingüe con banner animado e información sobre mis intereses.
->
-> Bilingual profile README with an animated banner and an overview of my interests.
+> <picture>
+>   <source media="(max-width: 470px)" srcset="./assets/texto/repositorio-310.svg">
+>   <source media="(max-width: 630px), (min-width: 768px) and (max-width: 920px)" srcset="./assets/texto/repositorio-440.svg">
+>   <source media="(max-width: 1110px)" srcset="./assets/texto/repositorio-580.svg">
+>   <img src="./assets/texto/repositorio-824.svg" width="100%" alt="README de perfil bilingüe con banner animado e información sobre mis intereses. Bilingual profile README with an animated banner and an overview of my interests.">
+> </picture>
 >
 > [Ver repositorio / View repository](https://github.com/ILV8411/ILV8411) · [Historial / History](https://github.com/ILV8411/ILV8411/commits/main/)
 
@@ -32,22 +34,21 @@
 
 <h3><img src="./assets/titulos/tecnologias.svg" width="478" alt="Tecnologías y herramientas / Technologies &amp; tools"></h3>
 
-**De la curiosidad al código / Turning curiosity into code**
-
-**Python · HTML · CSS**
-
-**Entorno / Environment** · Visual Studio Code · Git · GitHub
-
-En aprendizaje / Learning · Desarrollo / Development · Seguir aprendiendo / Never stop learning
+<picture>
+  <source media="(max-width: 470px)" srcset="./assets/texto/tecnologias-310.svg">
+  <source media="(max-width: 630px), (min-width: 768px) and (max-width: 920px)" srcset="./assets/texto/tecnologias-440.svg">
+  <source media="(max-width: 1110px)" srcset="./assets/texto/tecnologias-580.svg">
+  <img src="./assets/texto/tecnologias-824.svg" width="100%" alt="De la curiosidad al código / Turning curiosity into code Python · HTML · CSS Entorno / Environment · Visual Studio Code · Git · GitHub En aprendizaje / Learning · Desarrollo / Development · Seguir aprendiendo / Never stop learning">
+</picture>
 
 <h3><img src="./assets/titulos/intereses.svg" width="273" alt="Mis intereses / My interests"></h3>
 
-| Área / Area | Qué me interesa / What interests me |
-| --- | --- |
-| **Automatización / Automation** | Simplificar tareas / Making things easier |
-| **Discord** | Comunidades y bots / Communities and bots |
-| **Desarrollo web / Web development** | Crear experiencias / Creating experiences |
-| **Videojuegos / Gaming** | Explorar mundos virtuales / Exploring virtual worlds |
+<picture>
+  <source media="(max-width: 470px)" srcset="./assets/texto/intereses-310.svg">
+  <source media="(max-width: 630px), (min-width: 768px) and (max-width: 920px)" srcset="./assets/texto/intereses-440.svg">
+  <source media="(max-width: 1110px)" srcset="./assets/texto/intereses-580.svg">
+  <img src="./assets/texto/intereses-824.svg" width="100%" alt="Área / Area | Qué me interesa / What interests me Automatización / Automation | Simplificar tareas / Making things easier Discord | Comunidades y bots / Communities and bots Desarrollo web / Web development | Crear experiencias / Creating experiences Videojuegos / Gaming | Explorar mundos virtuales / Exploring virtual worlds">
+</picture>
 
 <a name="actividad"></a>
 
@@ -90,17 +91,20 @@ En aprendizaje / Learning · Desarrollo / Development · Seguir aprendiendo / Ne
 
 <a name="comentarios"></a>
 
-<p align="center">
-<strong>Deja un saludo, una pregunta o una sugerencia en mi libro de visitas.</strong><br>Leave a hello, a question, or a suggestion in my guestbook.
-</p>
+<picture>
+  <source media="(max-width: 470px)" srcset="./assets/texto/visitas-310.svg">
+  <source media="(max-width: 630px), (min-width: 768px) and (max-width: 920px)" srcset="./assets/texto/visitas-440.svg">
+  <source media="(max-width: 1110px)" srcset="./assets/texto/visitas-580.svg">
+  <img src="./assets/texto/visitas-824.svg" width="100%" alt="Deja un saludo, una pregunta o una sugerencia en mi libro de visitas. Leave a hello, a question, or a suggestion in my guestbook.">
+</picture>
 
 <p align="center">
   <a href="https://github.com/ILV8411/ILV8411/issues/1"><strong>Libro de visitas / Guestbook</strong></a>
 </p>
 
-<p align="center">
-  <strong>Toda persona experta empezó como principiante.</strong><br>
-  Every expert was once a beginner.<br>
-  <sub>Mantén la curiosidad. Sigue aprendiendo. Crea algo que te importe.</sub><br>
-  <sub>Stay curious. Keep learning. Build something meaningful.</sub>
-</p>
+<picture>
+  <source media="(max-width: 470px)" srcset="./assets/texto/cierre-310.svg">
+  <source media="(max-width: 630px), (min-width: 768px) and (max-width: 920px)" srcset="./assets/texto/cierre-440.svg">
+  <source media="(max-width: 1110px)" srcset="./assets/texto/cierre-580.svg">
+  <img src="./assets/texto/cierre-824.svg" width="100%" alt="Toda persona experta empezó como principiante. Every expert was once a beginner. Mantén la curiosidad. Sigue aprendiendo. Crea algo que te importe. Stay curious. Keep learning. Build something meaningful.">
+</picture>
