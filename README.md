@@ -5,32 +5,70 @@
 </picture>
 </p>
 
-<img width="390" src="./assets/caos.svg" alt="Magia del caos">
+<a name="sobre-mi"></a>
 
-**Wanda reescribe la realidad. Yo, el README.**
+<img width="390" src="./assets/caos.svg" alt="Sobre mí / About me">
 
-Soy **ILV_8411** y estoy aprendiendo **Python, HTML y CSS**. Me gusta cambiar un número, recargar la página y descubrir que acabo de mandar el menú a otra dimensión.
+**Bienvenido a mi universo digital.**
 
-Quiero aprender a automatizar tareas, darles personalidad a los bots de Discord y descubrir por qué el menú de algunos videojuegos ya te mete en su mundo antes de pulsar *Jugar*.
+**ES** · ¡Hola! Soy **ILV_8411**, un aprendiz de programación explorando el mundo del desarrollo. Actualmente estoy aprendiendo Python y desarrollo web, experimentando con nuevas tecnologías y convirtiendo ideas en proyectos. Me interesan especialmente la automatización, Discord y los videojuegos.
 
 <details>
 <summary>English · About me</summary>
 
-**Wanda rewrites reality. I rewrite the README.**
+**Welcome to my digital universe.**
 
-I’m **ILV_8411**, learning Python, HTML and CSS. I love changing one number, refreshing the page and discovering I’ve sent the menu to another dimension.
+**EN** · Hey! I'm **ILV_8411**, an aspiring developer exploring the world of programming. I'm currently learning Python and web development, experimenting with new technologies and discovering how to turn ideas into real projects. I'm particularly interested in automation, Discord, and gaming-related development.
 
-I want to automate repetitive tasks, give Discord bots a little personality and figure out how some games pull you into their world before you even hit *Play*.
+</details>
 
-The diagram below turns my handle into a sigil. Eight petals, four orbits, one continuous stroke, one full turn. Open the Python section to draw it yourself.
+<a name="repositorios"></a>
+
+<details>
+<summary><strong>Repositorios públicos</strong> / Public repositories</summary>
+
+> **[ILV8411 / ILV8411](https://github.com/ILV8411/ILV8411)**
+>
+> README de perfil bilingüe con banner animado e información sobre mis intereses.
+>
+> Bilingual profile README with an animated banner and an overview of my interests.
+>
+> [Ver repositorio / View repository](https://github.com/ILV8411/ILV8411) · [Historial / History](https://github.com/ILV8411/ILV8411/commits/main/)
+
+<sub><a href="https://raw.githubusercontent.com/ILV8411/ILV8411/main/assets/eclipse-banner-hechizo.gif">Ver banner en bucle / Watch the looping banner</a></sub>
+
+</details>
+
+<a name="tecnologias"></a>
+
+<details>
+<summary><strong>Tecnologías y herramientas</strong> / Technologies &amp; tools</summary>
+
+**De la curiosidad al código / Turning curiosity into code**
+
+**Python · HTML · CSS**
+
+**Entorno / Environment** · Visual Studio Code · Git · GitHub
+
+En aprendizaje / Learning · Desarrollo / Development · Seguir aprendiendo / Never stop learning
+
+</details>
+
+<details>
+<summary><strong>Mis intereses</strong> / My interests</summary>
+
+| Área / Area | Qué me interesa / What interests me |
+| --- | --- |
+| **Automatización / Automation** | Simplificar tareas / Making things easier |
+| **Discord** | Comunidades y bots / Communities and bots |
+| **Desarrollo web / Web development** | Crear experiencias / Creating experiences |
+| **Videojuegos / Gaming** | Explorar mundos virtuales / Exploring virtual worlds |
 
 </details>
 
 <a name="laboratorio"></a>
 
-<img width="390" src="./assets/firma.svg" alt="El sello de mi alias">
-
-Las cuatro cifras de `ILV_8411` son instrucciones. Si las sigues con un lápiz, obtienes mi firma.
+<img width="390" src="./assets/firma.svg" alt="Laboratorio / Learning lab">
 
 <p align="center">
 <picture>
@@ -42,82 +80,137 @@ Las cuatro cifras de `ILV_8411` son instrucciones. Si las sigues con un lápiz, 
 </p>
 
 <details>
-<summary><strong>Python</strong> · Dibujar el sello</summary>
+<summary><strong>Python</strong> · Filtrar archivos / Filter files</summary>
 
-Guarda [sello.py](https://github.com/ILV8411/ILV8411/blob/main/sello.py) y ejecútalo con `python sello.py` en un equipo con Python y Tk. Primero aparecen las cuatro guías. Después, el lápiz dibuja los ocho círculos sin levantarse del papel.
+Selecciona los archivos que terminan en `.gif`. / Keep only files ending in `.gif`.
 
 ```python
-import turtle as t
-
-t.bgcolor("#f5dfc2")
-t.hideturtle()
-t.speed(0)
-t.color("#281210")
-
-for r in (55, 98, 148, 177):
-    t.penup()
-    t.goto(0, -r)
-    t.pendown()
-    t.circle(r)
-
-t.penup()
-t.home()
-t.pendown()
-t.color("#b1191b")
-t.width(3)
-t.speed(6)
-
-petalos = 8
-for _ in range(petalos):
-    t.circle(68)
-    t.left(360 / petalos)
-
-t.done()
+archivos = ["banner.gif", "README.md", "icono.svg"]
+animados = [a for a in archivos if a.endswith(".gif")]
+print(animados)
 ```
 
-Cambia `petalos` a `5` o a `13`. El lápiz sigue dando una vuelta completa. Lo que cambia es cuánto gira después de cada círculo.
+**Resultado / Output** · `['banner.gif']`
 
 </details>
 
 <details>
-<summary><strong>HTML + CSS</strong> · Detener el tiempo</summary>
+<summary><strong>HTML</strong> · Abrir una nota / Open a note</summary>
 
-El dibujo es un [SVG](https://github.com/ILV8411/ILV8411/blob/main/assets/sello-8411.svg). Las estrellas tardan 56 segundos en dar una vuelta. Si prefieres menos movimiento, se queda quieta.
+Un desplegable con HTML. / A disclosure built with HTML.
+
+```html
+<details>
+  <summary>Ver nota</summary>
+  <p>El banner se repite en bucle.</p>
+</details>
+```
+
+<details>
+<summary>Probar el ejemplo / Try it</summary>
+
+El banner se repite en bucle. / The banner loops.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>CSS</strong> · Crear un degradado / Make a gradient</summary>
+
+Cuatro colores del tema en una sola línea. / Four colors from the theme in one line.
 
 ```css
-@keyframes roll {
-  to { transform: rotate(360deg) }
-}
-
-.orbit {
-  animation: roll 56s
-    linear infinite;
-}
-
-@media (prefers-reduced-motion) {
-  .orbit { animation: none }
+.acento {
+  height: 4px;
+  background: linear-gradient(90deg, #ff7598, #ffbc80, #c393ff, #7ee8e8);
 }
 ```
 
-En el [código del perfil](https://github.com/ILV8411/ILV8411/blob/main/README.md), la etiqueta `<picture>` elige otra composición para pantallas pequeñas. Mismo hechizo, menos espacio.
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/crimson-accent.svg#still">
+  <img src="./assets/crimson-accent.svg" width="100%" alt="Degradado de coral, ámbar, violeta y cian / Coral, amber, violet, and cyan gradient">
+</picture>
 
 </details>
 
 <details>
-<summary><strong>Archivo secreto</strong> · El guardián</summary>
+<summary>Recursos de aprendizaje / Learning resources</summary>
 
-En mi portada anterior, Wanda podía alterar la realidad. Al perro le bastaba con mirar a cámara para robarle la escena.
+- [Tutorial oficial de Python](https://docs.python.org/es/3/tutorial/)
+- [Estructura HTML en MDN](https://developer.mozilla.org/es/docs/Learn_web_development/Core/Structuring_content)
+- [Fundamentos de CSS en MDN](https://developer.mozilla.org/es/docs/Learn_web_development/Core/Styling_basics)
+- [Libro Pro Git en español](https://git-scm.com/book/es/v2)
 
-[Ver la portada animada](https://raw.githubusercontent.com/ILV8411/ILV8411/main/assets/eclipse-banner-hechizo.gif) · [Historial del perfil](https://github.com/ILV8411/ILV8411/commits/main/)
+</details>
+
+<a name="actividad"></a>
+
+<details>
+<summary><strong>Actividad</strong> / Activity</summary>
+
+[Ver calendario de contribuciones en GitHub / View my GitHub contribution calendar](https://github.com/ILV8411?tab=overview#js-contribution-activity-description)
+
+<details>
+<summary>Estadísticas de GitHub / GitHub dashboard</summary>
+
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ILV8411&amp;theme=github_dark&amp;bg_color=0D1117&amp;title_color=FF657D&amp;icon_color=94E1F2&amp;animation=load" alt="Estadísticas de GitHub / GitHub stats">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ILV8411&amp;theme=github_dark&amp;bg_color=0D1117&amp;title_color=C8A9FF&amp;animation=draw" alt="Lenguajes por repositorio / Languages by repository">
+</p>
+<p align="center">
+  <img width="75%" src="https://streak-stats.demolab.com?user=ILV8411&amp;hide_border=true&amp;background=0D1117&amp;ring=FF657D&amp;fire=FF9D8B&amp;currStreakLabel=FF657D&amp;sideLabels=C9D1D9&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;dates=8B949E" alt="Racha de GitHub / GitHub streak">
+</p>
+
+</details>
+
+<details>
+<summary>Gráfico de contribuciones / Contribution graph</summary>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ILV8411&amp;bg_color=0D1117&amp;color=FF657D&amp;line=E85670&amp;point=FFD2AC&amp;area=true&amp;area_color=B52F50&amp;hide_border=true&amp;custom_title=Development%20Activity" alt="Gráfico de contribuciones / Contribution activity graph">
+</p>
+
+</details>
+
+<p align="center">
+  <a href="https://github.com/ILV8411?tab=followers"><img src="https://img.shields.io/github/followers/ILV8411?style=for-the-badge&amp;logo=github&amp;label=Followers&amp;color=B52F50&amp;labelColor=181420" alt="Seguidores en GitHub / GitHub followers"></a>
+  <img src="https://komarev.com/ghpvc/?username=ILV8411&amp;style=for-the-badge&amp;color=990000&amp;label=PROFILE+VIEWS" alt="Visitas del perfil / Profile views">
+</p>
 
 </details>
 
 <img src="./assets/hilo.png" width="100%" alt="Dos manos entrelazan un hilo escarlata alrededor de una estrella.">
 
-<p align="center"><strong>¿Qué tarea te gustaría automatizar?</strong><br>
-Te leo por aquí.</p>
+<a name="comentarios"></a>
+
+<p align="center">
+<strong>Deja un saludo, una pregunta o una sugerencia en mi libro de visitas.</strong><br>Leave a hello, a question, or a suggestion in my guestbook.
+</p>
+
+<a name="contacto"></a>
 
 <p align="center">
   <a href="https://github.com/ILV8411/ILV8411/issues/1"><img src="./assets/visitas.svg" width="158" alt="Libro de visitas"></a> &nbsp;
   <a href="https://discord.com/users/1071858457747148890"><img src="./assets/discord.svg" width="98" alt="Discord"></a>
+</p>
+
+<details>
+<summary><strong>Contacto</strong> / Contact</summary>
+
+<p align="center">
+  <a href="https://discord.com/users/1071858457747148890">
+    <img src="https://statusbanner.com/banner/aurora-glass/1071858457747148890.svg?hideTag=1&amp;animatedAvatar=1&amp;radius=40&amp;profileBackground=1" width="520" alt="Actividad en Discord / Discord activity">
+  </a>
+</p>
+
+[Encuéntrame en Discord / Find me on Discord](https://discord.com/users/1071858457747148890) · [GitHub](https://github.com/ILV8411)
+
+</details>
+
+<p align="center">
+  <strong>Toda persona experta empezó como principiante.</strong><br>
+  Every expert was once a beginner.<br>
+  <sub>Mantén la curiosidad. Sigue aprendiendo. Crea algo que te importe.</sub><br>
+  <sub>Stay curious. Keep learning. Build something meaningful.</sub>
 </p>
